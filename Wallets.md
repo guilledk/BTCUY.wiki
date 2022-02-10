@@ -2,6 +2,10 @@
 * [Electrum](https://electrum.org)
 * [Samurai](https://samouraiwallet.com/)
 * [Mycelium](https://wallet.mycelium.com/)
+* [BlueWallet](https://bluewallet.io/)
+
+## Bitcoin/Lightning Network
+* [Muun](https://muun.com/)
 
 ## Ethereum
 * [MetaMask](https://metamask.io/)
@@ -10,4 +14,5 @@
 
 
 ## Genericas
+* [Exodus](https://www.exodus.com/)
 * [Safe Pal](https://www.safepal.io/)
